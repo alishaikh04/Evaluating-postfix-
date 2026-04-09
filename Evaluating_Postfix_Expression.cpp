@@ -88,7 +88,7 @@ void setValue (int number, char character)
     {
         if (arrcharacter[i] == character) 
         {
-            arrInteger[i] == number;
+            arrInteger[i] = number;
             return;
         }
     }
@@ -212,7 +212,7 @@ int main ()
     int value;
     cout << arrcharacter[i] << " : ";
     cin >> value;
-    arrInteger[i] = value;
+    setValue(value, arrcharacter[i]);
   }
 
 
